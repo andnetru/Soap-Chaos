@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="ru.andnetru.soapchaos.test" android:versionCode="23" android:versionName="1.0-rc.3">
+<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+<uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+<application android:label="Soap &amp; Chaos 1.0" android:icon="@drawable/soap_basin" android:theme="@android:style/Theme.Material.Light.NoActionBar.Fullscreen" android:hardwareAccelerated="true" android:allowBackup="false" android:usesCleartextTraffic="false">
+<activity android:name=".Lab" android:exported="true" android:screenOrientation="sensorLandscape" android:configChanges="orientation|screenSize|keyboardHidden">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>
+
+
+
+
+
+
+
+
+
+
+
